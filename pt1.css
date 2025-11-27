@@ -1,0 +1,43 @@
+body{
+   background-image: url(mountain.jpg);
+}
+
+
+div{
+ 
+
+   box-shadow: 10px;
+   border-color: black;
+   border-style: double;
+    height:450px;
+    width: 350px;
+   margin-top: 200px;
+   margin-left: 600px;
+   border-radius: 10px;
+   
+}
+h1{
+   color:aqua;
+}
+.one{
+   height: 35px;
+   width: 250px;
+   border-radius: 5px;
+   background-color: rgb(197, 241, 20);
+   color: rgb(43, 18, 155);
+   font-size: large;
+   
+}
+button{
+   height:30px;
+   width: 100px;
+   border-radius: 5px;
+   background: none;
+   color: white;
+}
+.two{
+   color: white;
+}
+img{
+   height: 80px;
+}
